@@ -1,6 +1,13 @@
 <!doctype html>
 <html lang="es">
   <head>
+    <script>
+      // La web se mudó a biblica.click. Quien aún la abra desde la dirección vieja (o desde una copia guardada
+      // por el service worker, que GitHub no puede redirigir) pasa al dominio nuevo automáticamente.
+      if (location.hostname === 'mikev23k.github.io') {
+        location.replace('https://biblica.click' + location.pathname.replace(/^\/Biblia/i, '') + location.search + location.hash);
+      }
+    </script>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <title>Biblia · Lectura y estudio</title>
